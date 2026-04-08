@@ -1,0 +1,29 @@
+[project]
+name = "content-factory-360"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.135.3",
+    "jsonpatch>=1.33",
+    "jsonpointer>=3.1.1",
+    "langchain>=1.2.13",
+    "langchain-core>=1.2.22",
+    "langchain-openai>=1.1.12",
+    "langgraph>=1.1.3",
+    "langgraph-cli[inmem]>=0.4.19",
+    "langsmith>=0.7.22",
+    "notion-client>=3.0.0",
+    "openai>=2.30.0",
+    "pydantic>=2.12.5",
+    "python-dotenv>=1.2.2",
+    "tavily-python>=0.7.23",
+    "typing-extensions>=4.15.0",
+    "uvicorn>=0.42.0",
+]
+
+[dependency-groups]
+dev = [
+    "langgraph-cli[inem]>=0.4.19",
+]

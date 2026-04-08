@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "content_factory": "app/graph/builder.py:graph"
+  },
+  "env": ".env"
+}
