@@ -32,7 +32,7 @@ def save_to_notion(state):
             },
 
             # 🔷 LinkedIn
-            "LinkedIn": {
+            "Instagram": {
                 "rich_text": [
                     {"text": {"content": state.get("Instagram_post", "")}}
                 ]
